@@ -3,7 +3,7 @@
  "package": "kadet",
  "version": "1.0.0",
  "title": "مكتبة kadet للغة APL",
- "description": "مكتبة kadet للغة APL. كلمات عربية للغة APL تلف حزمة kadet.",
+ "description": "تعريف كائنات بايثون معقّدة وإعادة استخدامها بأسماء عربية: التفريغ إلى JSON وYAML.",
  "entry": "kadet_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
